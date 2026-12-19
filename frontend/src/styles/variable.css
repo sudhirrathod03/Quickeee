@@ -1,0 +1,73 @@
+:root {
+  --bg-page: #fcf8f8;
+  --bg-surface: #fbefef;
+  --bg-tint: #f9dfdf;
+  --accent-blush: #f5afaf;
+
+  --ink-primary: #1a1414;
+  --ink-secondary: #6e5c5c;
+  --ink-inverse: #fcf8f8;
+
+  --accent-crimson: #c93b3b;
+  --accent-success: #1e6f50;
+  --accent-success-bg: #eaf5f0;
+
+
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --border-subtle: 1px solid #f0d4d4;
+  --border-strong: 1px solid #1a1414;
+  --max-width: 1320px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--ink-primary);
+  outline-offset: 2px;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  flex: 1;
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+}
