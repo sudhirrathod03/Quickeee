@@ -1,0 +1,62 @@
+[
+  {
+    "code": "FIRST200",
+    "title": "Flat ₹200 off",
+    "description": "Valid on orders of ₹1,499 or more. Perfect for your first drop.",
+    "type": "flat",
+    "value": 200,
+    "minOrder": 1499,
+    "maxDiscount": 200,
+    "expiry": "31 Jan 2027"
+  },
+  {
+    "code": "KICK15",
+    "title": "15% off up to ₹600",
+    "description": "Save 15% on orders above ₹2,999. Maximum discount ₹600.",
+    "type": "percent",
+    "value": 15,
+    "minOrder": 2999,
+    "maxDiscount": 600,
+    "expiry": "15 Feb 2027"
+  },
+  {
+    "code": "SNEAKER500",
+    "title": "Flat ₹500 off",
+    "description": "Instant ₹500 off on orders of ₹4,999 and above.",
+    "type": "flat",
+    "value": 500,
+    "minOrder": 4999,
+    "maxDiscount": 500,
+    "expiry": "28 Feb 2027"
+  },
+  {
+    "code": "DROP20",
+    "title": "20% off up to ₹1,500",
+    "description": "Big cart deal: 20% off on orders above ₹7,999 (capped at ₹1,500).",
+    "type": "percent",
+    "value": 20,
+    "minOrder": 7999,
+    "maxDiscount": 1500,
+    "expiry": "31 Mar 2027"
+  },
+  {
+    "code": "CARE100",
+    "title": "Flat ₹100 off",
+    "description": "Valid on any order of ₹799 or more, including essentials.",
+    "type": "flat",
+    "value": 100,
+    "minOrder": 799,
+    "maxDiscount": 100,
+    "expiry": "31 Jan 2027"
+  },
+  {
+    "code": "HAUS10",
+    "title": "10% off up to ₹300",
+    "description": "10% off on orders above ₹1,999. Maximum discount ₹300.",
+    "type": "percent",
+    "value": 10,
+    "minOrder": 1999,
+    "maxDiscount": 300,
+    "expiry": "20 Feb 2027"
+  }
+]
