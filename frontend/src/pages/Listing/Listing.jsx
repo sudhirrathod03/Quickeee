@@ -17,7 +17,7 @@ export default function Listing() {
   const [toastMsg, setToastMsg] = useState('');
   const [isLoading, setIsLoading] = useState(true);
 
-  // Brief simulated loading state so skeleton UI is visible
+
   useEffect(() => {
     const timer = setTimeout(() => setIsLoading(false), 400);
     return () => clearTimeout(timer);

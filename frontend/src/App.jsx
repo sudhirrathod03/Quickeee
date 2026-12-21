@@ -6,6 +6,7 @@ import Coupons from './pages/Coupons/Coupons';
 import Listing from './pages/Listing/Listing';
 import Bag from './pages/Bag/Bag';
 import Checkout from './pages/Checkout/Checkout';
+import Success from './pages/Success/Success';
 export default function App() {
   return (
     <BrowserRouter>
@@ -18,7 +19,7 @@ export default function App() {
               <Route path="/bag" element={<Bag/>} />
               <Route path="/coupons" element={<Coupons/>} />
               <Route path="/checkout" element={<Checkout/>} />
-              <Route path="/success" element={<h2>Screen 5: Success</h2>} />
+              <Route path="/success" element={<Success/>} />
             </Routes>
           </main>
           <Footer />
