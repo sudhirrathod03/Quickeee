@@ -2,8 +2,8 @@
   position: sticky;
   top: 0;
   z-index: 40;
-  background-color: #fcf8f8;
-  border-bottom: 1px solid #f0d4d4;
+  background-color: #F6F4EE;
+  border-bottom: 1px solid #DCD7C9;
 }
 
 .navbar-inner {
@@ -29,14 +29,14 @@
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  border: 1px solid #f0d4d4;
-  background-color: #fbefef;
+  border: 1px solid #DCD7C9;
+  background-color: #F6F4EE;
   color: #1a1414;
   text-decoration: none;
 }
 
 .navbar-back:hover {
-  background-color: #f9dfdf;
+  background-color: #F6F4EE;
 }
 
 .navbar-brand {
