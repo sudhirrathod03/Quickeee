@@ -2,8 +2,8 @@
   position: sticky;
   top: 0;
   z-index: 40;
-  background-color: #F6F4EE;
-  border-bottom: 1px solid #DCD7C9;
+  background-color: #f6f4ee;
+  border-bottom: 1px solid #dcd7c9;
 }
 
 .navbar-inner {
@@ -29,27 +29,27 @@
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  border: 1px solid #DCD7C9;
-  background-color: #F6F4EE;
-  color: #1a1414;
+  border: 1px solid #dcd7c9;
+  background-color: #f6f4ee;
+  color: #171c19;
   text-decoration: none;
 }
 
 .navbar-back:hover {
-  background-color: #F6F4EE;
+  background-color: #f6f4ee;
 }
 
 .navbar-brand {
-  font-family: 'Syne', sans-serif;
+  font-family: "Syne", sans-serif;
   font-size: 22px;
   font-weight: 800;
   letter-spacing: -0.5px;
-  color: #1a1414;
+  color: #171c19;
   text-decoration: none;
 }
 
 .navbar-dot {
-  color: #c93b3b;
+  color: #c2410c;
 }
 
 .navbar-bag-btn {
@@ -58,8 +58,8 @@
   gap: 8px;
   padding: 8px 14px;
   border-radius: 999px;
-  background-color: #1a1414;
-  color: #fcf8f8;
+  background-color: #171c19;
+  color: #f6f4ee;
   text-decoration: none;
   font-size: 14px;
   font-weight: 500;
@@ -78,12 +78,12 @@
   padding: 0 6px;
   border-radius: 999px;
   background-color: #3a3030;
-  font-family: 'JetBrains Mono', monospace;
+  font-family: "JetBrains Mono", monospace;
   font-size: 12px;
   font-weight: 600;
 }
 
 .navbar-badge.has-items {
-  background-color: #f5afaf;
-  color: #1a1414;
+  background-color: #dcd7c9;
+  color: #171c19;
 }

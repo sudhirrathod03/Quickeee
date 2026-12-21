@@ -12,8 +12,8 @@
 .modal-sheet {
   width: 100%;
   max-width: 440px;
-  background-color: #fcf8f8;
-  border: 1px solid #f0d4d4;
+  background-color: #f6f4ee;
+  border: 1px solid #dcd7c9;
   border-radius: 20px;
   padding: 22px;
 }
@@ -35,15 +35,15 @@
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 1px;
-  color: #6e5c5c;
+  color: #5e645f;
   text-transform: uppercase;
 }
 
 .modal-title {
-  font-family: 'Syne', sans-serif;
+  font-family: "Syne", sans-serif;
   font-size: 20px;
   font-weight: 700;
-  color: #1a1414;
+  color: #171c19;
   margin-top: 2px;
 }
 
@@ -51,9 +51,9 @@
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  border: 1px solid #f0d4d4;
-  background-color: #fbefef;
-  color: #1a1414;
+  border: 1px solid #dcd7c9;
+  background-color: #f6f4ee;
+  color: #171c19;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -61,21 +61,21 @@
 }
 
 .modal-close-btn:hover {
-  background-color: #f9dfdf;
+  background-color: #f6f4ee;
 }
 
 .modal-price {
-  font-family: 'JetBrains Mono', monospace;
+  font-family: "JetBrains Mono", monospace;
   font-size: 18px;
   font-weight: 600;
-  color: #1a1414;
+  color: #171c19;
   margin: 12px 0 18px;
 }
 
 .modal-label {
   font-size: 13px;
   font-weight: 600;
-  color: #6e5c5c;
+  color: #5e645f;
   margin-bottom: 10px;
 }
 
@@ -89,22 +89,22 @@
 .variant-pill {
   padding: 9px 16px;
   border-radius: 10px;
-  border: 1px solid #e6c5c5;
-  background-color: #fbefef;
-  color: #1a1414;
+  border: 1px solid #dcd7c9;
+  background-color: #f6f4ee;
+  color: #171c19;
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
 }
 
 .variant-pill:hover {
-  border-color: #1a1414;
+  border-color: #171c19;
 }
 
 .variant-pill.active {
-  background-color: #1a1414;
-  color: #fcf8f8;
-  border-color: #1a1414;
+  background-color: #171c19;
+  color: #f6f4ee;
+  border-color: #171c19;
 }
 
 .modal-confirm-btn {
@@ -112,8 +112,8 @@
   padding: 13px 16px;
   border-radius: 12px;
   border: none;
-  background-color: #c93b3b;
-  color: #fcf8f8;
+  background-color: #c2410c;
+  color: #f6f4ee;
   font-size: 15px;
   font-weight: 600;
   cursor: pointer;

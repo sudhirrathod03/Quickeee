@@ -1,6 +1,6 @@
 .site-footer {
-  border-top: 1px solid #DCD7C9;
-  background-color: #F6F4EE;
+  border-top: 1px solid #dcd7c9;
+  background-color: #f6f4ee;
   padding: 16px 20px;
   margin-top: auto;
 }
@@ -16,15 +16,15 @@
 }
 
 .footer-brand {
-  font-family: 'Syne', sans-serif;
+  font-family: "Syne", sans-serif;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 1px;
-  color: #6e5c5c;
+  color: #5e645f;
 }
 
 .footer-credit {
   font-size: 14px;
   font-weight: 500;
-  color: #1a1414;
+  color: #171c19;
 }
